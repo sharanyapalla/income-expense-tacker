@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Money Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Income & Expense Tracker</h1>
+
+    <section class="cards">
+      <h3>Income: ₹<span id="income">0</span></h3>
+      <h3>Expenses: ₹<span id="expenses">0</span></h3>
+      <h2>Balance: ₹<span id="balance">0</span></h2>
+    </section>
+
+    <form id="form">
+      <input id="description" placeholder="Description" required>
+      <input id="amount" type="number" min="1" placeholder="Amount" required>
+
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+
+      <select id="category" required>
+        <option value="">Choose category</option>
+        <option>Salary</option>
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Other</option>
+      </select>
+
+      <input id="date" type="date" required>
+      <button>Add Transaction</button>
+    </form>
+
+    <ul id="list"></ul>
+  </main>
+</body>
+</html>

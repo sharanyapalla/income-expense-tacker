@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+  margin: 0;
+  padding: 20px;
+}
+
+main {
+  max-width: 600px;
+  margin: auto;
+}
+
+.cards, form, li {
+  background: white;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 8px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+input, select, button {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: 0;
+  cursor: pointer;
+}
+
+li {
+  list-style: none;
+}
+
+@media (max-width: 500px) {
+  body { padding: 10px; }
+  .cards { display: block; }
+}
